@@ -12,6 +12,6 @@ Vol-scaled true-anchor washout sniper for the make.fun btc-race-24h-20261130-020
 
 ## Grade
 
-- Net PnL: TBD
-- Trades: TBD
-- Max drawdown: TBD
+- Net PnL: +$7.408925
+- Trades: 4 (win rate 100%)
+- Max drawdown: 0.48%
